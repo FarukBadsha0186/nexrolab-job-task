@@ -251,7 +251,7 @@ export function OverviewView({
             ? "MONDAY, DECEMBER 16, 2024"
             : "SOFIA CHEN · PROCESSING OFFICER"
         }
-        title={role === "owner" ? "Good morning, Sarah" : "Good morning, Sofia"}
+        title={role === "owner" ? "Good morning, Nobab" : "Good morning, Sofia"}
         subtitle={
           role === "owner"
             ? "Here's what's happening at Wanderlust Co. today."
@@ -1723,7 +1723,7 @@ export function TeamView() {
             <tbody>
               {[
                 {
-                  name: "Sarah Kim",
+                  name: "Nobab Sarkar",
                   initials: "SK",
                   role: "Agency owner",
                   cases: "—",
